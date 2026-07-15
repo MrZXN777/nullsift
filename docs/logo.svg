@@ -1,0 +1,19 @@
+<svg width="128" height="128" viewBox="0 0 128 128" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Nullsift logo">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="128" y2="128" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#39ff14"/>
+      <stop offset="1" stop-color="#00e5ff"/>
+    </linearGradient>
+  </defs>
+  <!-- rounded shield backdrop -->
+  <rect x="10" y="10" width="108" height="108" rx="26" stroke="url(#g)" stroke-width="4" opacity="0.55"/>
+  <!-- funnel / sieve -->
+  <path d="M36 40 H92 L70 72 V96 L58 88 V72 Z" stroke="url(#g)" stroke-width="5" stroke-linejoin="round"/>
+  <!-- sieve holes -->
+  <line x1="44" y1="52" x2="84" y2="52" stroke="url(#g)" stroke-width="3" stroke-dasharray="4 6" stroke-linecap="round"/>
+  <!-- falling secret bits caught -->
+  <circle cx="52" cy="30" r="3" fill="url(#g)"/>
+  <circle cx="64" cy="24" r="3" fill="url(#g)"/>
+  <circle cx="76" cy="30" r="3" fill="url(#g)"/>
+  <circle cx="64" cy="104" r="4.5" fill="url(#g)"/>
+</svg>
